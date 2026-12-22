@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "HorrorFont";
+  src: url("horror-font.woff2") format("woff2");
+}
+
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
+
+header {
+  border: 3px solid red;
+  padding: 20px;
+  
+  background-color: black;
+  background-image: url("https://images.unsplash.com/photo-1491982883790-ead7c97a047e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+  background-size: cover;
+  background-position: center;
+  
+  color: red;
+  font-family: "HorrorFont", Georgia, serif;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  background-color: #222;
+  background-image: url("https://images.unsplash.com/photo-1768329051109-9986d6926566?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+  background-size: cover;
+  background-position: center;
+  
+  color: white;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  gap: 10px;
+}
+
+.left-block {
+  background-color: #555;
+  height: 600;
+}
+
+.middle-block {
+  background-color: #777;
+  height: 600;
+}
+
+.right-block {
+  background-color: #555;
+  height: 600;
+}
+
+footer {
+    
+}
